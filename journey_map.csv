@@ -1,0 +1,8 @@
+Stage,User goal,Actions and touchpoints,Thought,Emotion,Pain point,Design opportunity
+Discover,Decide whether app suits a beginner,"Finds listing or recommendation; checks screenshots and reviews","Is this suitable for a complete beginner?",Curious,"Benefits vague; visuals may show advanced workouts","Show beginner plans, workout length, equipment needs, realistic outcomes"
+Create account,Get started quickly and safely,"Opens app; signs up; verifies account","Why do you need this information?",Interested but unsure,"Long form; unclear password rules","Minimal fields; privacy explanation; inline validation"
+Set goals,Choose a meaningful starting goal,"Selects habit, general fitness, or strength goal","Which goal should I choose?",Motivated,"Goals sound similar or technical","Plain-language descriptions; allow changes later"
+Choose preferences,Receive an achievable plan,"Selects level, workout type, duration, and days","Will this be too difficult? Can I change it?",Hopeful,"Unclear levels; too many choices","Examples; safe default; editable preferences"
+Details and permissions,Personalize without losing control,"Enters optional details; reviews permission requests","Is this required? What happens to my data?",Cautious,"Permissions requested too early","Explain benefit; separate optional permissions; allow skip"
+View plan,Understand next step,"Reviews weekly plan and first workout","What should I do first?",Reassured,"Plan may feel generic or demanding","Explain plan fit; highlight one next action"
+First workout,Complete a manageable session,"Starts workout; follows instructions; completes session","Am I doing this correctly?",Proud,"Unclear instructions; no beginner alternatives","Demonstrations; low-impact alternatives; supportive feedback"
